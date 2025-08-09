@@ -1,0 +1,37 @@
+@import "tailwindcss";
+/* src/App.css */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #fff0f5;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: linear-gradient(90deg, #ffb6c1, #ff69b4);
+  color: white;
+}
+
+.logo {
+  font-size: 1.5rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #ffe4e1;
+}

@@ -1,0 +1,24 @@
+.bienvenida-container {
+  text-align: center;
+  padding: 2rem;
+  background-color: #fff0f5;
+  border-radius: 15px;
+  margin: 2rem;
+  box-shadow: 0px 4px 15px rgba(255, 182, 193, 0.3);
+}
+
+.bienvenida-container h1 {
+  font-size: 2rem;
+  color: #ff69b4;
+}
+
+.bienvenida-container p {
+  font-size: 1.2rem;
+  color: #ff1493;
+}
+
+.bienvenida-img {
+  margin-top: 1rem;
+  max-width: 300px;
+  border-radius: 15px;
+}
